@@ -29,9 +29,9 @@ It means that it has been correctly connected to the computer.<BR>
 
 ## Install
 
-`export LINUX_VER=uname -r`
+`export LINUX_VER=uname -r`<BR>
 `cp ~/src/linux-source/drivers/media/rc/marmitek_remote.ko /lib/modules/$LINUX_VER/kernel/drivers/media/rc/marmitek_remote.ko`<BR>
 `cp ~/src/linux-source/drivers/media/rc/keymaps/rc-marmitek-x10.ko /lib/modules/$LINUX_VER/kernel/drivers/media/rc/keymaps/rc-marmitek-x10.ko`<BR>
 <BR>
 `cd /lib/modules/$LINUX_VER/`<BR>
-`depmod`
+`depmod`<BR>
