@@ -11,9 +11,9 @@ It permits to use all functionalities of the remote: <BR>
 # HowTo
 ## Hardware
 After linking the remote receiver:<BR>
-`$ lsusb<BR>
-Bus 004 Device 003: ID 0bc7:0005 X10 Wireless Technology, Inc. Wireless Transceiver (ACPI-compliant)
-`
+`$ lsusb`<BR>
+`Bus 004 Device 003: ID 0bc7:0005 X10 Wireless Technology, Inc. Wireless Transceiver (ACPI-compliant)`<BR>
+<BR>
 It means that it has been correctly connected to the computer.<BR>
 0bc7 is the vendor Id<BR>
 0005 is the product Id<BR>
