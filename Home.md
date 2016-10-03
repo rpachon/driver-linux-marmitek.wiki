@@ -1,7 +1,7 @@
 Welcome to the driver-linux-marmitek wiki!
 
 # About
-This is a driver for the Marmitek PC CONTROL Universal Remote User.
+This is a driver for the Marmitek PC CONTROL Universal Remote User.<BR>
 [manual](http://tv.manualsonline.com/manuals/mfg/marmitek/pc_control.html)
 
 It permits to use all functionalities of the remote: 
