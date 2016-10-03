@@ -4,33 +4,33 @@ Welcome to the driver-linux-marmitek wiki!
 This is a driver for the Marmitek PC CONTROL Universal Remote User.<BR>
 [manual](http://tv.manualsonline.com/manuals/mfg/marmitek/pc_control.html)
 
-It permits to use all functionalities of the remote: 
-- Mouse
-- Key
+It permits to use all functionalities of the remote: <BR>
+- Mouse<BR>
+- Key<BR>
 
 # HowTo
 ## Hardware
-After linking the remote receiver:
-`$ lsusb
+After linking the remote receiver:<BR>
+`$ lsusb<BR>
 Bus 004 Device 003: ID 0bc7:0005 X10 Wireless Technology, Inc. Wireless Transceiver (ACPI-compliant)
 `
-It means that it has been correctly connected to the computer.
-0bc7 is the vendor Id
-0005 is the product Id
+It means that it has been correctly connected to the computer.<BR>
+0bc7 is the vendor Id<BR>
+0005 is the product Id<BR>
 
 ## Build
-1. Download linux sources
-2. Put the files in the linux Sources
-3. And then build
-`cd ~/src/linux-source/drivers/media/rc/keymaps
-make
-cd ..
-make`
+1. Download linux sources<BR>
+2. Put the files in the linux Sources<BR>
+3. And then build<BR>
+`cd ~/src/linux-source/drivers/media/rc/keymaps<BR>
+make<BR>
+cd ..<BR>
+make`<BR>
 
 ## Install
 
-`cp ~/src/linux-source/drivers/media/rc/marmitek_remote.ko /lib/modules/`uname -r`/kernel/drivers/media/rc/marmitek_remote.ko
-cp ~/src/linux-source/drivers/media/rc/keymaps/rc-marmitek-x10.ko /lib/modules/`uname -r`/kernel/drivers/media/rc/keymaps/rc-marmitek-x10.ko
-
-cd /lib/modules/`uname -r`/
+`cp ~/src/linux-source/drivers/media/rc/marmitek_remote.ko /lib/modules/`uname -r`/kernel/drivers/media/rc/marmitek_remote.ko<BR>
+cp ~/src/linux-source/drivers/media/rc/keymaps/rc-marmitek-x10.ko /lib/modules/`uname -r`/kernel/drivers/media/rc/keymaps/rc-marmitek-x10.ko<BR>
+<BR>
+cd /lib/modules/`uname -r`/<BR>
 depmod`
