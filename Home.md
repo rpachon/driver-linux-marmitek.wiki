@@ -25,7 +25,7 @@ It means that it has been correctly connected to the computer.<BR>
 `cd ~/src/linux-source/drivers/media/rc/keymaps`<BR>
 `make`<BR>
 `cd ..`<BR>
-`make``<BR>
+`make`<BR>
 
 ## Install
 
