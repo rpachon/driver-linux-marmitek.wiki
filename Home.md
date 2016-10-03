@@ -22,15 +22,15 @@ It means that it has been correctly connected to the computer.<BR>
 1. Download linux sources<BR>
 2. Put the files in the linux Sources<BR>
 3. And then build<BR>
-`cd ~/src/linux-source/drivers/media/rc/keymaps<BR>
-make<BR>
-cd ..<BR>
-make`<BR>
+`cd ~/src/linux-source/drivers/media/rc/keymaps`<BR>
+`make`<BR>
+`cd ..`<BR>
+`make``<BR>
 
 ## Install
 
-`cp ~/src/linux-source/drivers/media/rc/marmitek_remote.ko /lib/modules/`uname -r`/kernel/drivers/media/rc/marmitek_remote.ko<BR>
-cp ~/src/linux-source/drivers/media/rc/keymaps/rc-marmitek-x10.ko /lib/modules/`uname -r`/kernel/drivers/media/rc/keymaps/rc-marmitek-x10.ko<BR>
+`cp ~/src/linux-source/drivers/media/rc/marmitek_remote.ko /lib/modules/`uname -r`/kernel/drivers/media/rc/marmitek_remote.ko`
+`cp ~/src/linux-source/drivers/media/rc/keymaps/rc-marmitek-x10.ko /lib/modules/`uname -r`/kernel/drivers/media/rc/keymaps/rc-marmitek-x10.ko`<BR>
 <BR>
-cd /lib/modules/`uname -r`/<BR>
-depmod`
+`cd /lib/modules/`uname -r`/`<BR>
+`depmod`
