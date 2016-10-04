@@ -38,8 +38,6 @@ Firstly you will have to install the new module:<BR>
 `depmod`<BR>
 
 Then you will have to blacklist the ati_remote module. Because it will be loaded for the 0bc7:0005 couple.<BR>
-create a file /etc/modprobe.d/blacklist-ati_remote.conf.
-`
-blacklist ati_remote
-blacklist rc-ati-x10
-`
+create a file /etc/modprobe.d/blacklist-ati_remote.conf: <BR>
+`blacklist ati_remote`<BR>
+`blacklist rc-ati-x10`<BR>
