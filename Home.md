@@ -29,9 +29,17 @@ It means that it has been correctly connected to the computer.<BR>
 
 ## Install
 
+Firstly you will have to install the new module:<BR>
 `export LINUX_VER=uname -r`<BR>
 `cp ~/src/linux-source/drivers/media/rc/marmitek_remote.ko /lib/modules/$LINUX_VER/kernel/drivers/media/rc/marmitek_remote.ko`<BR>
 `cp ~/src/linux-source/drivers/media/rc/keymaps/rc-marmitek-x10.ko /lib/modules/$LINUX_VER/kernel/drivers/media/rc/keymaps/rc-marmitek-x10.ko`<BR>
 <BR>
 `cd /lib/modules/$LINUX_VER/`<BR>
 `depmod`<BR>
+
+Then you will have to blacklist the ati_remote module. Because it will be loaded for the 0bc7:0005 couple.<BR>
+create a file /etc/modprobe.d/blacklist-ati_remote.conf.
+`
+blacklist ati_remote
+blacklist rc-ati-x10
+`
