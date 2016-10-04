@@ -46,3 +46,5 @@ Then you will have to blacklist the ati_remote module. Because it will be loaded
 create a file /etc/modprobe.d/blacklist-ati_remote.conf: <BR>
 `blacklist ati_remote`<BR>
 `blacklist rc-ati-x10`<BR>
+<BR>
+Now Restart and enjoy!
