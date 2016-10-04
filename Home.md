@@ -32,6 +32,7 @@ The problem is that this couple 0bc7:0005 is known in linux and module ati_remot
 You should now have 2 new files:<BR>
 * ~/linux-source/drivers/media/rc/marmitek_remote.ko
 * ~/linux-source/drivers/media/rc/keymaps/rc-marmitek-x10.ko
+
 ## Install
 Firstly you will have to install the new module: <BR>
 `export LINUX_VER=uname -r`<BR>
