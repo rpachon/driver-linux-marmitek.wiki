@@ -14,6 +14,8 @@ In order to get the code sent by the remote you have to:<BR>
 and by pressing keys on the remote we get for example (key 1):<BR>
 `[12366.589472] usb 1-5.2: Weird data, len=5 20 ee 11 82 7d 20 ...`<BR>
 `[12366.701467] usb 1-5.2: Weird data, len=5 20 ee 11 82 7d 20 ...`<BR>
+Then key 2:
+`[12659.323772] usb 1-5.2: Weird data, len=5 20 ee 11 42 bd 20 ...`<BR>
 <BR>
 The first line is for key down and the second one for key up.<BR>
 What we can say here is that each key is coded on 5 bytes. The first and last byte are 0x20. The first three bytes are 0x20 0xEE 0x11. And then 0x82 0x7D are the key code sent to the kernel.<BR>
