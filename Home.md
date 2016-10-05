@@ -8,20 +8,6 @@ It permits to use all functionalities of the remote: <BR>
 - Mouse<BR>
 - Key<BR>
 
-Mouse is managed by the ati_remote module but other keys are not managed.<BR>
-In order to get the code sent by the remote you have to:<BR>
-`demsg -w`<BR>
-and by pressing keys on the remote we get for example (key 1):<BR>
-`[12366.589472] usb 1-5.2: Weird data, len=5 20 ee 11 82 7d 20 ...`<BR>
-`[12366.701467] usb 1-5.2: Weird data, len=5 20 ee 11 82 7d 20 ...`<BR>
-Then key 2:
-`[12659.323772] usb 1-5.2: Weird data, len=5 20 ee 11 42 bd 20 ...`<BR>
-<BR>
-The first line is for key down and the second one for key up.<BR>
-What we can say here is that each key is coded on 5 bytes. The first and last byte are 0x20. The first three bytes are 0x20 0xEE 0x11. And then 0x82 0x7D are the key code sent to the kernel.<BR>
-The goal now is to map these keycodes to a known key KEY_KP1.<BR>
-
-
 # HowTo
 ## Hardware
 After plugging the remote receiver: <BR>
@@ -32,7 +18,22 @@ It means that it has been correctly connected to the computer.<BR>
 0bc7 is the vendor Id<BR>
 0005 is the product Id<BR>
 
-The problem is that this couple 0bc7:0005 is known in linux and module ati_remote will be automatically loaded. But it seems that marmitek has implemented a different communication protocol regarding the key. Indeed mouse part of the remote should work with the ati_remote module.
+The problem is that this couple 0bc7:0005 is known in linux and module ati_remote will be automatically loaded. But it seems that marmitek has implemented a different communication protocol regarding the key. Indeed mouse part of the remote should work with the ati_remote module.<BR>
+
+Mouse is managed by the ati_remote module but other keys are not managed.<BR>
+In order to get the code sent by the remote you have to:<BR>
+`demsg -w`<BR>
+and by pressing keys on the remote we get for example (key 1):<BR>
+`[12366.589472] usb 1-5.2: Weird data, len=5 20 ee 11 82 7d 20 ...`<BR>
+`[12366.701467] usb 1-5.2: Weird data, len=5 20 ee 11 82 7d 20 ...`<BR>
+Then key 2:<BR>
+`[12659.323772] usb 1-5.2: Weird data, len=5 20 ee 11 42 bd 20 ...`<BR>
+<BR>
+The first line is for key down and the second one for key up.<BR>
+What we can say here is that each key is coded on 5 bytes. The first and last byte are 0x20. The first three bytes are 0x20 0xEE 0x11. And then 0x82 0x7D are the key code sent to the kernel.<BR>
+The goal now is to map these keycodes to a known key KEY_KP1.<BR>
+<BR>
+It is what this driver do.<BR>
 
 ## Build
 1. Download linux sources. (said that they are in ~/linux-source)<BR>
