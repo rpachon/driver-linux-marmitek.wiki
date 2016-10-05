@@ -8,6 +8,18 @@ It permits to use all functionalities of the remote: <BR>
 - Mouse<BR>
 - Key<BR>
 
+Mouse is managed by the ati_remote module but other keys are not managed.<BR>
+In order to get the code sent by the remote you have to:<BR>
+`demsg -w`<BR>
+and by pressing keys on the remote we get for example (key 1):<BR>
+`[12366.589472] usb 1-5.2: Weird data, len=5 20 ee 11 82 7d 20 ...`<BR>
+`[12366.701467] usb 1-5.2: Weird data, len=5 20 ee 11 82 7d 20 ...`<BR>
+<BR>
+The first line is for key down and the second one for key up.<BR>
+What we can say here is that each key is coded on 5 bytes. The first and last byte are 0x20. The first three bytes are 0x20 0xEE 0x11. And then 0x82 0x7D are the key code sent to the kernel.<BR>
+The goal now is to map these keycodes to a known key KEY_KP1.<BR>
+
+
 # HowTo
 ## Hardware
 After plugging the remote receiver: <BR>
