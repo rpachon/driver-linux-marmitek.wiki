@@ -35,6 +35,10 @@ The goal now is to map these keycodes to a known key KEY_KP1.<BR>
 <BR>
 It is what this driver do.<BR>
 
+## Key Mapping
+You can modify the file rc-marmitek-x10.c in order to adapt to your own keymapping.<BR>
+This one is specially done for Kodi with a fr layout.<BR>
+
 ## Build
 1. Download linux sources. (said that they are in ~/linux-source)<BR>
 2. Put the files in the linux Sources. (drivers/media/rc/keymaps & drivers/media/rc)<BR>
