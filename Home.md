@@ -41,7 +41,7 @@ This one is specially done for Kodi with a fr layout.<BR>
 
 ## Build
 1. Download linux sources. (said that they are in ~/linux-source)<BR>
-2. Put the files in the linux Sources. (drivers/media/rc/keymaps & drivers/media/rc)<BR>
+2. Put the files in the linux Sources. (drivers/media/rc/keymaps & drivers/media/rc & /include/media)<BR>
 3. And then build<BR>
 `cd ~/linux-source/drivers/media/rc/keymaps`<BR>
 `make`<BR>
