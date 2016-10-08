@@ -30,7 +30,10 @@ Then key 2:<BR>
 `[12659.323772] usb 1-5.2: Weird data, len=5 20 ee 11 42 bd 20 ...`<BR>
 <BR>
 The first line is for key down and the second one for key up.<BR>
-What we can say here is that each key is coded on 5 bytes. The first byte is 0x20. The first three bytes are 0x20 0xEE 0x11. And then 0x82 0x7D are the key code sent to the kernel.<BR>
+What we can say here is that each key is coded on 5 bytes. The first three bytes are always 0x20 0xEE 0x11. And then 0x82 0x7D are the key code sent to the kernel.<BR>
+Some checks can be make as: <BR>
+0xEE + 0x11 = 0xFF<BR>
+and the sum of 2 bytes of the key code must be 0xFF too.<BR>
 The goal now is to map these keycodes to a known key KEY_KP1.<BR>
 <BR>
 It is what this driver do.<BR>
