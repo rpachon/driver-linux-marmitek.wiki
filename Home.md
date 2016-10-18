@@ -34,6 +34,7 @@ and by pressing keys on the remote we get for example (key 1):<BR>
 Then key 2:<BR>
 ```bash
 [12659.323772] usb 1-5.2: Weird data, len=5 20 ee 11 42 bd 20 ...
+[12659.522852] usb 1-5.2: Weird data, len=5 20 ee 11 42 bd 20 ...
 ````
 The first line is for key down and the second one for key up.<BR>
 What we can say here is that each key is coded on 5 bytes. The first three bytes are always 0x20 0xEE 0x11. And then 0x82 0x7D are the key code sent to the kernel.<BR>
