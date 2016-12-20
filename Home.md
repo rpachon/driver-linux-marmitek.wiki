@@ -23,7 +23,7 @@ It means that it has been correctly connected to the computer.<BR>
 **0bc7** is the vendor Id<BR>
 **0005** is the product Id<BR>
 
-The problem is that this couple 0bc7:0005 is known in linux and module ati_remote will be automatically loaded. But it seems that marmitek has implemented a different communication protocol regarding the key. Indeed mouse part of the remote should work with the ati_remote module.<BR>
+The problem is that this couple 0bc7:0005 is known in linux and module ati_remote will be automatically loaded. But it seems that marmitek has implemented a different communication protocol regarding the key (or ati_remote module is wrong). Indeed mouse part of the remote should work with the ati_remote module.<BR>
 
 Mouse is managed by the ati_remote module but other keys are not managed.<BR>
 In order to get the code sent by the remote you have to:<BR>
