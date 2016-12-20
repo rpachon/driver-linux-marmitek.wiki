@@ -2,7 +2,11 @@ Welcome to the driver-linux-marmitek wiki!
 
 # About
 This is a driver for the Marmitek PC CONTROL Universal Remote User.<BR>
-[manual](http://tv.manualsonline.com/manuals/mfg/marmitek/pc_control.html)
+[manual](http://tv.manualsonline.com/manuals/mfg/marmitek/pc_control.html)<BR>
+
+The PC remote works with the wireless X10 USB receiver (CM21A). The remote sends wireless RF signals to the CM21A receiver which is connected to your PC's USB port.<BR>
+
+This driver will make your remote to be recognized without installing/using LIRC.<BR>
 
 It permits to use all functionalities of the remote: <BR>
 - Mouse<BR>
