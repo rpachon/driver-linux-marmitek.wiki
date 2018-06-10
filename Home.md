@@ -28,7 +28,7 @@ The problem is that this couple 0bc7:0005 is known in linux and module ati_remot
 Mouse is managed by the ati_remote module but other keys are not managed.<BR>
 In order to get the code sent by the remote you have to:<BR>
 ```bash
-demsg -w
+dmesg -w
 ```
 and by pressing keys on the remote we get for example (key 1):<BR>
 ```bash
